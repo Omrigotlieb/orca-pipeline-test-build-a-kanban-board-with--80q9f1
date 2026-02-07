@@ -3,7 +3,8 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "test": "vitest run"
+    "test": "vitest run",
+    "build": "node -e \"const fs=require('fs');const files=['src/app.js','src/kanban-data.js','src/kanban-storage.js','src/kanban-ui.js'];files.forEach(f=>{try{fs.readFileSync(f,'utf8');console.log('OK: '+f)}catch(e){console.error('FAIL: '+f);process.exit(1)}});console.log('Build complete')\""
   },
   "devDependencies": {
     "jsdom": "^25.0.1",
